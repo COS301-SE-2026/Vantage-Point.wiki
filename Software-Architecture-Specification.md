@@ -106,7 +106,9 @@ The developer who triggers the deployment script saves the terminal output of th
 ## CI/CD Pipeline Diagram
 
 When any pull request is made or any code is commited to a branch, the following process gets run to ensure that the code is functional, tested, and good quality. Backend and Frontend will only run if changes were made to the Backend and Frontend folders respectively.
-<img width="754" height="624" alt="CI_CD_front_back_security" src="https://github.com/user-attachments/assets/bdf950fc-4dc6-4901-b66c-9a35548b2768" />
+
+<img width="754" height="624" alt="CI_CD_front_back_security" src="https://github.com/user-attachments/assets/c40b4c53-98e9-42cb-97ef-b82aac70dbb8" />
 
 The Deployment pipeline run on the Main and Staging branches only and are activated on any push to these branches. Separate workflows exist for each of the branches, but they run the same way so they are shown on the same diagram.
+
 <img width="614" height="524" alt="Deployment_pipeline" src="https://github.com/user-attachments/assets/697099b4-f9f3-4b3a-b24f-9952dbcf6010" />
