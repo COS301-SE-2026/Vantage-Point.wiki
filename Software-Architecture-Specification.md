@@ -23,12 +23,15 @@ Vantage Point will ingest game coordinate data, process spatial relationships, a
 ### Design Patterns
 
 Composite Design Pattern
-    • The match timeline data, as it is received from Riot’s Match-v5 API is a string in approximate JSON format, which is translated into a composite object in the system’s API.
-        ◦ This makes the data easier to work with and reformat. It also allows simpler access to different parts of the data.
-        ◦ This also accounts for the differing shape of match timeline data.
+
+* The match timeline data, as it is received from Riot’s Match-v5 API is a string in approximate JSON format, which is translated into a composite object in the system’s API.
+    * This makes the data easier to work with and reformat. It also allows simpler access to different parts of the data.
+    * This also accounts for the differing shape of match timeline data.
+
 Observer Design Pattern
-    • The observer will be set up to watch from input data from the API and trigger requests and processing thereof at the appropriate data processing module.
-        ◦ This would allows for more streamlined match data processing and faster turnaround time. 
+
+* The observer will be set up to watch from input data from the API and trigger requests and processing thereof at the appropriate data processing module.
+    * This would allow for more streamlined match data processing and faster turnaround time. 
 
 ### Constraints
 
