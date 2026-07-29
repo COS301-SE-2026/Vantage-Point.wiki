@@ -18,7 +18,9 @@ Sonarqube also gives code a reliability rating based on the number of potential 
 ### Black
 
 Black is a package library used to standardize and enforce format of python files in the backend folder of the repo.
+
 Some of the formatting rules it enforces include:
+
     • Only one full expression or simple statement per line
     • Line lengths are limited to 88 characters
     • Maximum one line of whitespace between code within functions
