@@ -9,6 +9,16 @@ Vantage Point will ingest game coordinate data, process spatial relationships, a
 ### Architectural Patterns
 
 
+    1. Layered Architecture Pattern
+       Vantage Point is built as an N-Tier system, consisting of the following layers:
+        1. Frontend Layer: This mainly consists of the UI and basic functionality encoded within
+        2. ML and Data Processing Layer: This layer contains the KNN model and is where all intensive data processing and analysis will be done
+        3. API and Backend Layer: The API will communicate with the Riot Match-v5 API outside of the system to get input data. Other backend processes are also contained in this layer
+        4. Database Layer: Here is where the system will store and organize all users ad system data
+    2. Microservices Architecture Pattern
+       The API is built according to the microservices architecture pattern:
+        1. API endpoint are grouped according to functionality/ purpose
+
 
 ### Design Patterns
 
@@ -61,21 +71,19 @@ Frontend & Visualization:
 
 ## API Contracts
 
-[say something about the swagger docs and that markdown doc that Shaun is making]
+Our API is documented using Swagger. There also exist a markdown file as a backup.
 
 ## Deployment
 ### Deployment Requirements
-#### URL
-
-
-
 #### Environment Parity
 
-
+All branches, save for main, are deployed and run locally for testing and debugging. This is done using docker containers and local .env files.
+Staging does go through the full deployment pipeline to deploy locally and allow for rollbacks. This allows use to see how the code would go through the Main branch pipeline and iron out any bugs.
+Main is the only branch that gets deployed on on an AWS server, which is done by running a shell script on it via SHH.
 
 #### Containerisation
 
-
+The system run in two seperate Docker containers. One containing the postgres database, and another for the website, API, and other backend/frontend files. 
 
 #### Secrets Management
 
