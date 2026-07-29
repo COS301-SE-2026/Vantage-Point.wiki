@@ -87,7 +87,8 @@ The system run in two seperate Docker containers. One containing the postgres da
 
 #### Secrets Management
 
-[secrets are used when the containers get spun up, and then disconnected from the server once they are running]
+Locally, secrets are kept in three .env files, namely in the backend, frontend, and root folders. These are formatted according to .env.example files in each respective folder.
+On the AWS server,  secrets are managed by AWS services.
 
 #### Rollback Strategy
 
