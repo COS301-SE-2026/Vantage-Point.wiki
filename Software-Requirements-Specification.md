@@ -39,7 +39,9 @@ The system has been set up to allow for three different kinds of users:
         7.1. As a user, I want to be able to make and log in to a secure and safe profile, so that I can have access to the system without concerns for integrity and security of my data 
 
 ## Use Cases
-### Matches and Recommendations
+### Matches
+
+<img width="312" height="362" alt="Matches_UC" src="https://github.com/user-attachments/assets/1b442197-1efe-4afb-b155-77f2dffcfe33" />
 
     UC 1. Match Overview
            Actor: Player
@@ -57,6 +59,11 @@ The system has been set up to allow for three different kinds of users:
            Actor: Player
            TUCBW: The player selects from a list of toggles which elements to display on the overview
            TUCEW: The system reloads the map overview to display selected elements without reloading the entire page
+    
+### Recommendations
+
+<img width="352" height="217" alt="Recommendation_UC" src="https://github.com/user-attachments/assets/64b4eec1-e5f3-461f-a657-ebb688f680c9" />
+
     UC 5. Match Recommendations
            Actor: System (RF models)
            TUCBW: The system pulls player data and match information from the static match and runs it as input in the Roles and Champion RF models
@@ -68,6 +75,8 @@ The system has been set up to allow for three different kinds of users:
 
 ### Admin Actions
 
+<img width="371" height="282" alt="Admin Actions" src="https://github.com/user-attachments/assets/06111a50-738b-4600-a724-4f47f0fd9348" />
+
     UC 8. Manage User Accounts
            Actor: Super Admin
            TUCBW: The Super Admin assigns a user profile to a role, “Player” or “Admin”
@@ -77,11 +86,13 @@ The system has been set up to allow for three different kinds of users:
            TUCBW: The system saves error messages and logs, and creates an entry for each to display to admin users 
            TUCEW: The Admin can view, repair, and mark the errors as resolved
     UC 10. Manage Matches
-           Actor: Admin
+           Actor: Super Admin and Admin
            TUCBW: The Admin removes any match from the system, given confirmation is received by the system to proceed
            TUCEW: The system will confirm the delete and remove the match and all associated coordinate and event data from the database
 
 ### Data Ingestion
+
+<img width="252" height="212" alt="Data Ingestion" src="https://github.com/user-attachments/assets/c98911d2-c472-4106-8e1c-7735c8bc955d" />
 
     UC 11. Upload Assets
            Actor: Admin
